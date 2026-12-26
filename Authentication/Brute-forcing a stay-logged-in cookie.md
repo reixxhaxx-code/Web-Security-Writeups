@@ -230,13 +230,11 @@ The stay-logged-in cookie acted like a login credential. If an attacker guessed 
 The one-minute lockout I observed applied to my repeated login attempts. Testing the stay-logged-in cookie through the account page was a different path, so that login-form lockout did not stop this attack.
 
 ## 7. The Lesson
-
-- A persistent login cookie must be treated like a password. Anyone who steals or guesses it may be able to access the account.
 - Base64 is encoding, not encryption.
 - Do not build authentication cookies directly from a username and a fast password hash.
 - Use a cryptographically random, unpredictable token for persistent login.
 - Store only a secure representation of the token on the server, bind it to the correct account, and support expiry and revocation.
 - Use a modern password-hashing algorithm such as Argon2id, bcrypt, or scrypt for passwords.
-- Test more than the login form. Other authentication paths, such as persistent-login cookies, may have separate weaknesses. (credit goes to chatgpt, I searched a lot)
+- Test more than the login form. Other authentication paths, such as persistent-login cookies, may have separate weaknesses. (credit goes to chatgpt, I searched a lot, also cover the knowledge gap and why it matters)
 
 **Final thought:** I first thought the stay-logged-in cookie was just another session value. After decoding it, I found that it exposed a predictable structure based on the username and password hash. That turned the cookie into something I could brute-force with a candidate list.
