@@ -6,7 +6,7 @@
 
 **Platform:** PortSwigger Web Security Academy
 
-**Lab Link:**https://portswigger.net/web-security/access-control/lab-multi-step-process-with-no-access-control-on-one-step
+**Lab Link:** https://portswigger.net/web-security/access-control/lab-multi-step-process-with-no-access-control-on-one-step
 
 **Tools used:** Burp Suite
 
