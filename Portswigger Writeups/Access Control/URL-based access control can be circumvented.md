@@ -1,6 +1,16 @@
+# Lab: URL-based access control can be circumvented
+**Category**: Access Control — Privilege Escalation
+
+**Difficulty**: Practitioner
+
+**Platform**: PortSwigger Web Security Academy
+
+**Lab Link**: https://portswigger.net/web-security/access-control/lab-url-based-access-control-can-be-circumvented
+
+**Tools used**: Burp Suite
 ## The Mystery
 
-The lab had an unauthenticated admin panel at `/admin`, but when I tried to open it, I got **403 Forbidden — Access denied**.
+The lab had an unauthenticated admin panel at `/admin` but when I tried to open it, I got **403 Forbidden — Access denied**.
 
 The description gave me a clue: the front-end was blocking external access to `/admin`, while the back-end framework supported the `X-Original-URL` header.
 
